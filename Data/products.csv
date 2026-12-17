@@ -1,0 +1,151 @@
+product_id,product_name,category_id,brand,unit,selling_price,cost_price,is_perishable
+1,Banana,1,Fresh Farm,6 pcs,45,36.46,True
+2,Apple Royal Gala,1,Fresh Farm,500 g,125,92.07,True
+3,Tomato,1,Fresh Farm,500 g,35,29.01,True
+4,Potato,1,Fresh Farm,1 kg,45,35.7,True
+5,Onion,1,Fresh Farm,1 kg,55,36.34,True
+6,Spinach,1,Fresh Farm,250 g,30,25.64,True
+7,Carrot,1,Fresh Farm,500 g,48,38.76,True
+8,Cucumber,1,Fresh Farm,500 g,38,30.89,True
+9,Mango,1,Fresh Farm,1 kg,160,106.91,True
+10,Lemon,1,Fresh Farm,250 g,45,33.26,True
+11,Ginger,1,Fresh Farm,100 g,22,15.87,True
+12,Garlic,1,Fresh Farm,200 g,55,46.41,True
+13,Capsicum,1,Fresh Farm,250 g,40,31.27,True
+14,Cauliflower,1,Fresh Farm,1 pc,55,45.16,True
+15,Coriander,1,Fresh Farm,100 g,18,13.28,True
+16,Toned Milk,2,Amul,500 ml,28,19.32,True
+17,Full Cream Milk,2,Amul,1 L,70,53.34,True
+18,Curd,2,Mother Dairy,400 g,45,29.43,True
+19,Paneer,2,Amul,200 g,95,78.1,True
+20,Butter,2,Amul,100 g,60,46.74,True
+21,Eggs,2,Eggoz,6 pcs,85,68.58,True
+22,Cheese Slices,2,Britannia,200 g,145,104.11,True
+23,Greek Yogurt,2,Epigamia,90 g,65,55.48,True
+24,Oats,2,Quaker,500 g,105,87.83,True
+25,Corn Flakes,2,Kelloggs,475 g,195,158.19,True
+26,Muesli,2,Yoga Bar,400 g,299,204.16,True
+27,Lassi,2,Amul,200 ml,25,18.57,True
+28,Ghee,2,Amul,500 ml,330,214.38,True
+29,Buttermilk,2,Mother Dairy,200 ml,15,10.11,True
+30,Peanut Butter,2,Pintola,350 g,199,157.26,True
+31,Classic Chips,3,Lays,52 g,20,16.08,False
+32,Masala Chips,3,Lays,52 g,20,17.06,False
+33,Kurkure Masala,3,Kurkure,90 g,30,21.35,False
+34,Aloo Bhujia,3,Haldirams,200 g,55,39.68,False
+35,Moong Dal,3,Haldirams,200 g,60,44.6,False
+36,Salted Peanuts,3,Haldirams,200 g,65,44.31,False
+37,Popcorn,3,ACT II,60 g,35,23.4,False
+38,Dark Chocolate,3,Amul,150 g,160,119.14,False
+39,Dairy Milk,3,Cadbury,50 g,50,34.5,False
+40,Oreo Cookies,3,Cadbury,120 g,35,27.56,False
+41,Good Day,3,Britannia,200 g,45,33.13,False
+42,Nachos,3,Cornitos,150 g,99,81.5,False
+43,Trail Mix,3,Happilo,200 g,249,197.72,False
+44,Cola,4,Coca-Cola,750 ml,45,31.89,False
+45,Pepsi,4,Pepsi,750 ml,45,37.04,False
+46,Sprite,4,Sprite,750 ml,45,36.77,False
+47,Mango Drink,4,Maaza,600 ml,40,29.01,False
+48,Orange Juice,4,Real,1 L,125,87.93,False
+49,Mixed Fruit Juice,4,Tropicana,1 L,135,106.67,False
+50,Mineral Water,4,Bisleri,1 L,20,13.41,False
+51,Soda,4,Kinley,750 ml,25,17.1,False
+52,Energy Drink,4,Red Bull,250 ml,125,80.2,False
+53,Coconut Water,4,Paper Boat,200 ml,50,40.66,False
+54,Tea,4,Tata Tea,250 g,135,106.15,False
+55,Instant Coffee,4,Nescafe,50 g,185,147.1,False
+56,Green Tea,4,Tetley,25 bags,155,125.82,False
+57,Toothpaste,5,Colgate,150 g,105,77.8,False
+58,Toothbrush,5,Oral-B,1 pc,55,42.08,False
+59,Soap,5,Dove,100 g,65,43.6,False
+60,Shampoo,5,Clinic Plus,175 ml,110,73.17,False
+61,Conditioner,5,Dove,180 ml,210,165.28,False
+62,Face Wash,5,Himalaya,100 ml,155,115.26,False
+63,Body Lotion,5,Nivea,200 ml,245,187.27,False
+64,Sanitary Pads,5,Whisper,15 pcs,180,145.49,False
+65,Hand Wash,5,Dettol,200 ml,85,66.27,False
+66,Deodorant,5,Nivea,150 ml,225,171.4,False
+67,Hair Oil,5,Parachute,200 ml,95,72.49,False
+68,Razor,5,Gillette,1 pc,85,60.08,False
+69,Dishwash Gel,6,Vim,500 ml,115,74.38,False
+70,Detergent Powder,6,Surf Excel,1 kg,145,106.73,False
+71,Floor Cleaner,6,Lizol,500 ml,105,72.16,False
+72,Toilet Cleaner,6,Harpic,500 ml,105,76.64,False
+73,Glass Cleaner,6,Colin,500 ml,110,91.05,False
+74,Garbage Bags,6,Beco,30 pcs,125,86.43,False
+75,Tissue Roll,6,Origami,4 pcs,155,101.19,False
+76,Scrub Pad,6,Scotch-Brite,3 pcs,60,42.11,False
+77,Laundry Liquid,6,Ariel,1 L,245,172.62,False
+78,Aluminium Foil,6,Freshwrapp,9 m,95,74.63,False
+79,Mosquito Repellent,6,Goodknight,45 ml,85,64.82,False
+80,Air Freshener,6,Godrej aer,220 ml,155,125.93,False
+81,White Bread,7,Britannia,400 g,45,35.38,True
+82,Brown Bread,7,Modern,400 g,55,40.12,True
+83,Multigrain Bread,7,English Oven,400 g,75,61.43,True
+84,Pav,7,Harvest Gold,6 pcs,40,27.07,True
+85,Burger Buns,7,Modern,4 pcs,55,35.47,True
+86,Croissant,7,Bakers Dozen,2 pcs,110,72.58,True
+87,Rusk,7,Britannia,200 g,50,39.95,True
+88,Chocolate Muffin,7,Winkies,2 pcs,65,48.2,True
+89,Pizza Base,7,English Oven,2 pcs,65,43.91,True
+90,Garlic Bread,7,Bakers Dozen,200 g,120,90.03,True
+91,Fruit Cake,7,Britannia,150 g,60,40.41,True
+92,Khari,7,Local Bakery,200 g,70,55.52,True
+93,Atta,8,Aashirvaad,5 kg,285,210.37,False
+94,Basmati Rice,8,India Gate,1 kg,145,104.95,False
+95,Toor Dal,8,Tata Sampann,1 kg,175,123.61,False
+96,Moong Dal,8,Tata Sampann,500 g,95,73.97,False
+97,Chana Dal,8,Fortune,500 g,65,46.77,False
+98,Sugar,8,Madhur,1 kg,55,36.26,False
+99,Salt,8,Tata Salt,1 kg,28,18.65,False
+100,Sunflower Oil,8,Fortune,1 L,145,123.48,False
+101,Mustard Oil,8,Dhara,1 L,165,138.58,False
+102,Turmeric,8,Everest,100 g,45,35.73,False
+103,Red Chilli Powder,8,MDH,100 g,65,45.4,False
+104,Garam Masala,8,Everest,100 g,95,81.06,False
+105,Poha,8,24 Mantra,500 g,65,52.74,False
+106,Suji,8,Rajdhani,500 g,45,35.9,False
+107,Masala Noodles,9,Maggi,70 g,15,11.08,False
+108,Atta Noodles,9,Maggi,72 g,25,17.5,False
+109,Cup Noodles,9,Nissin,70 g,55,36.37,False
+110,Pasta,9,Bambino,500 g,95,79.66,False
+111,Instant Upma,9,MTR,80 g,45,33.31,False
+112,Instant Poha,9,MTR,80 g,45,30.8,False
+113,Ready Dal Makhani,9,Haldirams,300 g,125,88.41,False
+114,Ready Rajma,9,MTR,300 g,115,88.25,False
+115,Soup,9,Knorr,50 g,55,37.34,False
+116,Pasta Sauce,9,Veeba,250 g,125,103.56,False
+117,Instant Dosa Mix,9,Gits,200 g,75,60.52,False
+118,Vermicelli,9,Bambino,400 g,65,51.89,False
+119,Baby Diapers M,10,Pampers,20 pcs,399,293.29,False
+120,Baby Diapers L,10,MamyPoko,20 pcs,425,330.65,False
+121,Baby Wipes,10,Himalaya,72 pcs,155,119.12,False
+122,Baby Soap,10,Johnson’s,75 g,65,50.89,False
+123,Baby Shampoo,10,Johnson’s,200 ml,175,115.25,False
+124,Baby Lotion,10,Sebamed,100 ml,425,310.88,False
+125,Baby Powder,10,Himalaya,100 g,110,71.41,False
+126,Baby Oil,10,Johnson’s,200 ml,225,168.45,False
+127,Baby Cereal,10,Nestle Cerelac,300 g,285,203.08,False
+128,Diaper Rash Cream,10,Himalaya,50 g,135,90.69,False
+129,Frozen Peas,11,Safal,500 g,95,62.96,True
+130,French Fries,11,McCain,420 g,145,111.55,True
+131,Aloo Tikki,11,McCain,400 g,145,98.24,True
+132,Veg Nuggets,11,ITC Master Chef,300 g,175,147.62,True
+133,Vanilla Ice Cream,11,Amul,750 ml,175,134.37,True
+134,Chocolate Ice Cream,11,Kwality Walls,700 ml,225,161.17,True
+135,Frozen Corn,11,Safal,500 g,110,84.7,True
+136,Veg Momos,11,Prasuma,400 g,235,151.58,True
+137,Chicken Nuggets,11,Venky’s,400 g,245,208.47,True
+138,Frozen Paratha,11,Haldirams,400 g,125,93.26,True
+139,Frozen Samosa,11,McCain,400 g,155,125.89,True
+140,Chicken Breast,12,FreshToHome,500 g,245,161.26,True
+141,Chicken Curry Cut,12,FreshToHome,500 g,185,138.21,True
+142,Chicken Drumsticks,12,Licious,500 g,255,190.73,True
+143,Mutton Curry Cut,12,Licious,500 g,475,402.0,True
+144,Rohu Fish,12,FreshToHome,500 g,245,187.62,True
+145,Prawns,12,Licious,250 g,325,241.85,True
+146,Chicken Sausage,12,Venky’s,250 g,165,115.29,True
+147,Fish Fillet,12,FreshToHome,250 g,275,196.06,True
+148,Chicken Mince,12,Licious,500 g,265,199.96,True
+149,Seer Fish,12,FreshToHome,500 g,525,386.69,True
+150,Chicken Salami,12,Prasuma,200 g,185,119.28,True

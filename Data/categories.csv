@@ -1,0 +1,13 @@
+category_id,category_name,parent_category
+1,Fruits & Vegetables,Fresh Food
+2,Dairy & Breakfast,Fresh Food
+3,Snacks & Munchies,Grocery
+4,Beverages,Grocery
+5,Personal Care,Non-food
+6,Household Essentials,Non-food
+7,Bakery,Fresh Food
+8,Staples,Grocery
+9,Instant Food,Grocery
+10,Baby Care,Non-food
+11,Frozen Food,Grocery
+12,Meat & Seafood,Fresh Food

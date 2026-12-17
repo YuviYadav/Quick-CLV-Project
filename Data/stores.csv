@@ -1,0 +1,21 @@
+store_id,store_name,city_id,pincode,store_opening_date,store_type
+1,QuickKart Vijay Nagar,1,452010,2025-03-01,Dark Store
+2,QuickKart Palasia,1,452001,2025-03-01,Dark Store
+3,QuickKart Rau,1,453331,2025-03-01,Dark Store
+4,QuickKart Gomti Nagar,2,226010,2025-03-01,Dark Store
+5,QuickKart Aliganj,2,226024,2025-03-01,Dark Store
+6,QuickKart Hazratganj,2,226001,2025-03-01,Dark Store
+7,QuickKart Dwarka,3,110075,2025-03-01,Dark Store
+8,QuickKart Rohini,3,110085,2025-03-01,Dark Store
+9,QuickKart Saket,3,110017,2025-03-01,Dark Store
+10,QuickKart Laxmi Nagar,3,110092,2025-03-01,Dark Store
+11,QuickKart Sector 18,4,201301,2025-03-01,Dark Store
+12,QuickKart Sector 62,4,201309,2025-03-01,Dark Store
+13,QuickKart Sector 137,4,201305,2025-03-01,Dark Store
+14,QuickKart Indiranagar,5,560038,2025-03-01,Dark Store
+15,QuickKart Koramangala,5,560034,2025-03-01,Dark Store
+16,QuickKart Whitefield,5,560066,2025-03-01,Dark Store
+17,QuickKart Jayanagar,5,560041,2025-03-01,Dark Store
+18,QuickKart Gachibowli,6,500032,2025-03-01,Dark Store
+19,QuickKart Kukatpally,6,500072,2025-03-01,Dark Store
+20,QuickKart Banjara Hills,6,500034,2025-03-01,Dark Store

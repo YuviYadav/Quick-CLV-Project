@@ -1,0 +1,60 @@
+cities: 6 records
+cities PK: PASS
+stores: 20 records
+stores PK: PASS
+stores.city_id FK: PASS
+categories: 12 records
+categories PK: PASS
+products: 150 records
+products PK: PASS
+products.category_id FK: PASS
+customers: 60,000 records
+customers PK: PASS
+customers.city_id FK: PASS
+orders: 200,000 records
+orders PK: PASS
+orders.customer_id FK: PASS
+orders.store_id FK: PASS
+order_items: 721,718 records
+order_items PK: PASS
+order_items.order_id FK: PASS
+order_items.product_id FK: PASS
+payments: 200,000 records
+payments PK: PASS
+payments.order_id FK: PASS
+customer_sessions: 349,963 records
+customer_sessions PK: PASS
+customer_sessions.customer_id FK: PASS
+customer_reviews: 30,184 records
+customer_reviews PK: PASS
+customer_reviews.customer_id FK: PASS
+customer_reviews.order_id FK: PASS
+customer_reviews.product_id FK: PASS
+marketing_campaigns: 18 records
+marketing_campaigns PK: PASS
+customer_campaigns: 39,600 records
+customer_campaigns PK: PASS
+customer_campaigns.customer_id FK: PASS
+customer_campaigns.campaign_id FK: PASS
+Exact counts: PASS
+Repeat requirements: PASS
+Line totals: PASS
+Order totals: PASS
+Basket sizes: PASS
+Positive quantities and prices: PASS
+Signup before order: PASS
+Order window: PASS
+Review products: PASS
+Review customer and status: PASS
+Payment amounts: PASS
+Payment method: PASS
+Store city: PASS
+Repeat customers: 36,000
+Repeat percentage: 60.00%
+Customers with 3+ orders: 18,000
+Gross order value INR: 101,470,122.13
+Gross captured transaction value INR: 97,436,104.08
+Net captured after refunds INR: 94,147,794.71
+Cancelled orders: 8,045
+Refunded orders (full or partial): 9,021
+Synthetic data; prices are illustrative. Product prices include tax; only delivery fee tax is separately modeled. Payment records represent final payment outcomes, not an event ledger. Campaign conversion indicates observed order during campaign, not causal attribution.
