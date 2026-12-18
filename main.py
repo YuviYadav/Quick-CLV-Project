@@ -7,7 +7,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import LabelEncoder
 import joblib
 import datetime
-df = pd.read_csv(r'Data\orders.csv')
+df = pd.read_csv('Data\orders.csv')
 
 df['order_date'] = pd.to_datetime(df['order_date'])
 df['date'] = df['order_date'].dt.date
